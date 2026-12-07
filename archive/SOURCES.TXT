@@ -1,0 +1,72 @@
+THIRD TEMPLE FOUNDATION
+SOURCE INDEX 0001
+2026-12-07
+
+A starting point for recovering the original distributions.
+This is a source index, not a claim that the files have been acquired.
+
+01  TEMPLEOS DISTRIBUTIONS
+
+https://templeos.org/Downloads/
+https://mirror.clarkson.edu/templeos/Downloads/
+https://templeos.org/Downloads/md5sums.txt
+
+Both directory listings report the following filenames and byte counts.
+Dates below are directory timestamps, not independently established release dates.
+MD5 values are published by templeos.org, not locally calculated.
+
+FILENAME                     BYTES     DIRECTORY DATE  PUBLISHED MD5
+TOS_Distro.ISO               17346560  2017-11-20      bc0a9310776e536ad52c68df558cfdc1
+TOS_Lite.ISO                  2007040  2017-11-20      a6479efcb3850f5667f66fb8ef6d1bac
+TOS_Supplemental1.ISO.C       8445952  2017-11-20      e8bd06b9f3993003af20b6d16bc5b688
+TOS_Supplemental2.ISO.C         98304  2017-11-20      1e0860303c2c279dfae7cf096e75a8e7
+TOS_Supplemental3.ISO.C         49152  2017-11-20      428732ccdd089ecb70a85c988a608889
+TempleOS.ISO                 17350656  2017-12-15      2facf5d7cfa08de4c47aede4a64cfb44
+TempleOSLite.ISO              2009088  2018-01-29      470093c848f4086ffafd5d7967bd9c8a
+
+02  HISTORICAL DISK IMAGES
+
+https://archive.org/details/TempleOS_ISO_Archive
+
+The item listing includes these early images:
+JCD_051231.ISO
+LTCD_060719.ISO
+LTCD_060720.ISO
+LTCD_070816.ISO
+SparrowOSTS_121127.ISO
+
+It also lists TempleOS versions 3.11 through 5.03 and multiple dated
+5.03 distributions. These are discovery leads. Filename dates alone
+do not prove release dates.
+
+03  SOURCE TREE REFERENCES
+
+Observed GitHub branch heads on 2026-12-07. These are third-party
+archive references, not proof of original authorship or raw ISO identity.
+
+https://github.com/cia-foundation/TempleOS/tree/c26482bb6ad3f80106d28504ec5db3c6a360732c
+  archive   c26482bb6ad3f80106d28504ec5db3c6a360732c
+  tree      02b508a8ff9739e628f7eca19b0521f76632d325
+
+https://github.com/Francesco149/TempleOSGit
+  HOPPY     353d513680a5a5a7bfedb70c8c363ab60f79c132
+  JCD       df040b3f0007df8e7a1aa1ffa11205f8776a8f2a
+  LTCD      28c6d0f7e422fcabe7640b4d91f581ffe61598fd
+  SparrowOS f89b0f858b29188637a974c579543aa592a45d2b
+  TempleOSCD c19266fc82575b9656db9fe675f9919e3505aeff
+
+04  ACQUISITION STATUS
+
+Directory metadata comparison: 7 matching image entries.
+Raw image acquisition: not completed.
+curl https://templeos.org/Downloads/TempleOS.ISO returned exit 6
+(could not resolve host).
+Internet Archive historical and v5.03 SHA-256 manifests: fetch failed.
+Locally calculated SHA-256: none.
+Byte comparison: not performed.
+Boot verification: not performed.
+
+First acquisition target: TempleOS.ISO.
+Acquire both copies independently, check byte count and published MD5,
+calculate SHA-256, compare bytes, then preserve the unmodified image.
+Keep divergent copies separately. Record actual source and capture time.
